@@ -1,0 +1,26 @@
+<div class="page">
+    @if (loading) {
+        <mat-spinner diameter="50"></mat-spinner>
+    } @else if (error) {
+        <p role="alert">{{ error }}</p>
+        <a mat-button routerLink="/">Back to pets</a>
+    } @else if (pet) {
+        <mat-card>
+            <mat-card-header>
+                <mat-card-title class="title">{{ pet.name }}</mat-card-title>
+                <mat-card-subtitle>{{ pet.petType }}</mat-card-subtitle>
+            </mat-card-header>
+            <mat-card-content>
+                <p><strong>Breed:</strong> {{ pet.breed || "-" }}</p>
+                <p><strong>Gender:</strong> {{ pet.gender || "-" }}</p>
+                <p><strong>Age:</strong> {{ pet.age || "-" }}</p>
+                <p><strong>Notes:</strong> {{ pet.notes || "-" }}</p>
+            </mat-card-content>
+            <mat-card-actions>
+                <a mat-button routerLink="/">Back to pets</a>
+                <a mat-button [routerLink]="['/pets', pet._id, 'edit']">Edit</a>
+                <button mat-button color="warn" (click)="remove()">Delete</button>
+            </mat-card-actions>
+        </mat-card>
+    }
+</div>

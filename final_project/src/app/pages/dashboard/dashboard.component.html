@@ -1,0 +1,23 @@
+<div class="page">
+    <h1>Pets:</h1>
+    <a mat-raised-button color="primary" routerLink="/pets/new" class="add-button">Add Pet</a>
+    <mat-form-field appearance="outline">
+        <mat-label>Search</mat-label>
+        <input matInput [(ngModel)]="search" placeholder="Search">
+    </mat-form-field>
+
+    @if (loading) {
+        <mat-spinner diameter="50"></mat-spinner>
+    } @else if (error) {
+        <p role="alert">{{ error }}</p>
+        <button mat-flat-button (click)="load()">Retry</button>
+    } @else if (filtered.length === 0) {
+        <p>{{ pets.length === 0 ? "No pets found. Add a new pet!" : "No pets match your search." }}</p>
+    } @else {
+        <div class="grid">
+            @for (pet of filtered; track pet._id) {
+                <app-pet-card [pet]="pet" (remove)="remove($event)"></app-pet-card>
+            }
+        </div>
+    }
+</div>

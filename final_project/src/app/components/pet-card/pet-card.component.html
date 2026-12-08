@@ -1,0 +1,11 @@
+<mat-card>
+    <mat-card-header>
+        <mat-card-title class="title">{{ pet.name }}</mat-card-title>
+        <mat-card-subtitle>{{ pet.petType }}{{ pet.breed ? ' · ' + pet.breed : '' }}</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-actions>
+        <a mat-button [routerLink]="['/pets', pet._id]">View</a>
+        <a mat-button [routerLink]="['/pets', pet._id, 'edit']">Edit</a>
+        <button mat-button color="warn" (click)="remove.emit(pet)">Delete</button>
+    </mat-card-actions>
+</mat-card>

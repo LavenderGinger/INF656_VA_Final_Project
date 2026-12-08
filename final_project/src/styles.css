@@ -1,0 +1,99 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; background-color: #daf9f4; }
+main { padding: 20px; }
+
+.mat-mdc-card {
+  --mdc-elevated-card-container-color: #cbe;
+  padding-bottom: 7px;
+  margin-bottom: 10px;
+}
+
+.pet-toolbar {
+  justify-content: center;
+}
+
+.page h1 {
+    color: darkblue;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+form mat-form-field {
+  width: 100%;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.mat-mdc-button:hover {
+  background-color: rgb(172, 206, 200);
+}
+
+.mat-mdc-form-field {
+  --mat-form-field-filled-container-color: #ebffe1;
+}
+
+.mat-mdc-form-field-flex {
+  background-color: #ebffe1;
+}
+
+.mat-mdc-form-field .mdc-floating-label,
+.mat-mdc-form-field .mat-mdc-floating-label {
+  color: #375d51 !important;
+}
+
+.mat-mdc-form-field.mat-focused .mdc-floating-label {
+  color: #7e15c0 !important;
+}
+
+.mat-mdc-form-field input::placeholder,
+.mat-mdc-form-field textarea::placeholder {
+  color: #dfc0f4 !important;
+}
+
+.mat-mdc-form-field input,
+.mat-mdc-form-field textarea {
+  color: #115b4f !important;
+}
+
+.mat-mdc-text-field-wrapper {
+  background-color: #ebffe1 !important;
+  border-radius: 4px;
+}
+
+.add-button {
+  margin-right: 16px;
+}
+
+.mat-mdc-card-header {
+  background-color: transparent;
+  padding: 0;
+}
+
+.mat-mdc-card-header-text {
+  width: 100%;
+}
+
+.mat-mdc-card-title {
+  background-color: rgba(200, 172, 255, 0.933);
+  padding-left: 6px;
+  margin: 0;
+  color: rgb(64, 3, 108) !important;
+  font-weight: 600;
+}
+
+.mat-mdc-card-subtitle {
+  padding-left: 8px;
+  color: #115b4f !important;
+}
