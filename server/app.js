@@ -9,7 +9,7 @@ import{ notFound } from "./middleware/notFound.js";
 const app = express();
 
 app.use(requestLogger);
-app.use(cors({ origin: "https://inf656-va-final-project.onrender.com" }));
+app.use(cors({ origin: "https://inf656-va-final-project-1.onrender.com/" }));
 app.use(express.json());
 app.use("/api/v1/pets", petRoutes);
 app.use(notFound);
