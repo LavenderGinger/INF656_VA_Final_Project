@@ -1,8 +1,8 @@
 Pet Profile Organizer:
 
 Links:
-Render URL:
-API URL:
+Backend URL: https://inf656-va-final-project.onrender.com/api/v1/pets
+Frontend URL: https://inf656-va-final-project-1.onrender.com/
 
 Project structure:
 'final_project' folder = Frontend
